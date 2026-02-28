@@ -1,0 +1,113 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: rgb(247, 247, 247);
+  overflow-x: hidden;
+}
+
+
+header {
+  background-color: rgb(231, 232, 227);
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  color: darkgray;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+  padding: 0;
+  margin: 0;
+}
+
+.carousel {
+  width: 100%;
+  height: 60vh;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Slides */
+.slides {
+  display: flex;
+  height: 100%;
+  transition: transform 0.5s ease;
+}
+
+/* Cada imagen ocupa exactamente el ancho completo */
+.slides img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  flex: 0 0 100%;
+}
+
+/* Ocultar radios */
+input {
+  display: none;
+}
+
+/* Movimiento */
+#slide1:checked ~ .slides { transform: translateX(0); }
+#slide2:checked ~ .slides { transform: translateX(-100%); }
+#slide3:checked ~ .slides { transform: translateX(-200%); }
+
+/* Botones */
+.navigation {
+  position: absolute;
+  bottom: 20px;
+  width: 100%;
+  text-align: center;
+}
+
+.navigation label {
+  display: inline-block;
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  background: white;
+  margin: 5px;
+  cursor: pointer;
+}
+
+.navigation label:hover {
+  background: gray;
+}
+galeria-tabla {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 2rem 0;
+}
+.galeria-tabla td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: center;
+  vertical-align: middle;
+  box-shadow: inset 0 0 5px rgba(0,0,0,0.1);
+  box-decoration-break: clone;
+}
+.galeria-tabla td {
+  vertical-align: middle;
+}
+.galeria-tabla img {
+  width: 100%;
+  height: auto;   /* CLAVE */
+  border-radius: 10px;
+  object-fit: cover;
+  background-size: auto;
+}
+footer {
+  background-color: rgb(231, 232, 227);
+  text-align: center;
+  padding: 1rem;
+  margin-top: 2rem;
+  color: darkgray;
+}
